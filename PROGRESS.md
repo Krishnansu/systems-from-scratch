@@ -18,9 +18,10 @@ Module 11 completed.
 ## Module 12 — Production Systems
 
 - [x] L154 — CI/CD
+- [x] L155 — Blue-Green Deployment
 
 ### Current Lesson
-L154 — CI/CD
+L155 — Blue-Green Deployment
 
 ### Next Lesson
-L155 — Blue-Green Deployment
+L156 — Canary Deployment
