@@ -242,8 +242,8 @@
 - [x] Blue-Green Deployment
 - [x] Canary Deployment
 - [x] Feature Flags
-- [ ] CDN
-- [ ] Production DNS and Global Traffic Management (CNAMEs, Endpoint management, GSLB, Regional Failover)
+- [x] CDN
+- [x] Production DNS and Global Traffic Management (CNAMEs, Endpoint management, GSLB, Regional Failover)
 - [ ] Infrastructure as Code
 - [ ] Cloud Architecture
 - [ ] Disaster Recovery

@@ -22,9 +22,10 @@ Module 11 completed.
 - [x] L156 — Canary Deployment
 - [x] L157 — Feature Flags
 - [x] L158 — CDN
+- [x] L159 — Production DNS and Global Traffic Management
 
 ### Current Lesson
-L158 — CDN
+L159 — Production DNS and Global Traffic Management
 
 ### Next Lesson
-L159 — Production DNS and Global Traffic Management
+L160 — Infrastructure as Code

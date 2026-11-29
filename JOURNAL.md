@@ -540,3 +540,8 @@ Studied how feature flags decouple deployment from feature release. Covered rele
 ## 2026-11-29 — Lesson 158: CDN
 
 Studied Content Delivery Networks as geographically distributed edge infrastructure for serving cacheable content close to users. Covered PoPs, edge caches, origin shields, cache hits and misses, edge routing, browser versus shared caching, HTTP cache directives, cache keys and Vary, ETag-based revalidation, TTL, purge/invalidation, versioned assets, safe caching of API responses, and CDN security capabilities. Examined production debugging of stale content and cross-user cache leakage. Next: Lesson 159 — Production DNS and Global Traffic Management.
+
+
+## 2026-11-29 — Lesson 159: Production DNS and Global Traffic Management
+
+Studied production DNS and how CNAME-based hostnames connect to GTM-controlled DNS names. Covered recursive resolvers, authoritative DNS, geographic, latency-based, weighted, and priority routing. Explored GSLB endpoint registries, health checks, regional versus instance health, and the separation between global routing, regional load balancing, Kubernetes Services, and service meshes. Compared active-active and active-passive architectures, traced regional failover, and examined DNS TTL, resolver caching, existing connections, RTO, RPO, capacity, data consistency, split-brain risks, and controlled failback. Next: Lesson 160 — Infrastructure as Code.
