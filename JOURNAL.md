@@ -530,3 +530,8 @@ Studied blue-green deployment as a strategy that prepares a second production-ca
 ## 2026-11-29 — Lesson 156: Canary Deployment
 
 Studied progressive production exposure: routing a small share of traffic to a new version, comparing it with the stable baseline, and advancing, pausing, or aborting based on evidence. Covered weighted routing, sample size and observation windows, technical and business metrics, sticky sessions, uneven traffic, shared-state side effects, and independent controls for background workers. Distinguished canary from blue-green and considered combining the strategies. Next: Lesson 157 — Feature Flags.
+
+
+## 2026-11-29 — Lesson 157: Feature Flags
+
+Studied how feature flags decouple deployment from feature release. Covered release, operational, experiment, and permission flags; local, remote, and hybrid evaluation; deterministic user-based percentage rollouts; targeting rules; and the distinction between canary routing and feature exposure. Examined configuration propagation, safe defaults, observability, flag lifecycle, technical debt, and why feature flags cannot replace backend authorization. Next: Lesson 158 — CDN.
