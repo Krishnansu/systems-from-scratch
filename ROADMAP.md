@@ -240,8 +240,8 @@
 
 - [x] CI/CD
 - [x] Blue-Green Deployment
-- [ ] Canary Deployment
-- [ ] Feature Flags
+- [x] Canary Deployment
+- [x] Feature Flags
 - [ ] CDN
 - [ ] Production DNS and Global Traffic Management (CNAMEs, Endpoint management, GSLB, Regional Failover)
 - [ ] Infrastructure as Code
