@@ -545,3 +545,8 @@ Studied Content Delivery Networks as geographically distributed edge infrastruct
 ## 2026-11-29 — Lesson 159: Production DNS and Global Traffic Management
 
 Studied production DNS and how CNAME-based hostnames connect to GTM-controlled DNS names. Covered recursive resolvers, authoritative DNS, geographic, latency-based, weighted, and priority routing. Explored GSLB endpoint registries, health checks, regional versus instance health, and the separation between global routing, regional load balancing, Kubernetes Services, and service meshes. Compared active-active and active-passive architectures, traced regional failover, and examined DNS TTL, resolver caching, existing connections, RTO, RPO, capacity, data consistency, split-brain risks, and controlled failback. Next: Lesson 160 — Infrastructure as Code.
+
+
+## 2026-11-29 — Lesson 160: Infrastructure as Code
+
+Studied Infrastructure as Code and why production infrastructure should be reproducible, version-controlled, reviewable, and automated. Compared declarative and imperative approaches, then explored Terraform providers, resources, data sources, variables, outputs, and modules. Traced the Terraform init → plan → review → apply lifecycle and examined how state maps configuration to real resources, why remote state and locking matter, and how drift is detected. Covered idempotency, dependency graphs, production CI/CD practices, state security, and the complementary roles of Terraform, configuration management, and Kubernetes. Next: Lesson 161 — Cloud Architecture.

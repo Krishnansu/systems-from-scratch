@@ -244,7 +244,7 @@
 - [x] Feature Flags
 - [x] CDN
 - [x] Production DNS and Global Traffic Management (CNAMEs, Endpoint management, GSLB, Regional Failover)
-- [ ] Infrastructure as Code
+- [x] Infrastructure as Code
 - [ ] Cloud Architecture
 - [ ] Disaster Recovery
 - [ ] Security Fundamentals

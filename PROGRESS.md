@@ -23,9 +23,10 @@ Module 11 completed.
 - [x] L157 — Feature Flags
 - [x] L158 — CDN
 - [x] L159 — Production DNS and Global Traffic Management
+- [x] L160 — Infrastructure as Code
 
 ### Current Lesson
-L159 — Production DNS and Global Traffic Management
+L160 — Infrastructure as Code
 
 ### Next Lesson
-L160 — Infrastructure as Code
+L161 — Cloud Architecture
