@@ -525,3 +525,8 @@ Started Module 12 — Production Systems by studying Continuous Integration, Con
 ## 2026-11-24 — Lesson 155: Blue-Green Deployment
 
 Studied blue-green deployment as a strategy that prepares a second production-capable environment before switching customer traffic. Traced the release lifecycle from deploying and validating Green to switching a stable routing layer, monitoring the release, and retaining Blue for rollback. Examined Kubernetes Service selector changes and EndpointSlice updates, including propagation and existing-connection behavior. Explored why traffic rollback does not reverse database writes or external side effects, and how expand-and-contract migrations preserve compatibility between application versions sharing a database. Compared blue-green with rolling and canary deployments, and considered capacity, readiness, business validation, sessions, caches, and background jobs. Added a Kubernetes commands reference for inspecting environments, switching the Service selector, and rolling back. Next: Lesson 156 — Canary Deployment.
+
+
+## 2026-11-29 — Lesson 156: Canary Deployment
+
+Studied progressive production exposure: routing a small share of traffic to a new version, comparing it with the stable baseline, and advancing, pausing, or aborting based on evidence. Covered weighted routing, sample size and observation windows, technical and business metrics, sticky sessions, uneven traffic, shared-state side effects, and independent controls for background workers. Distinguished canary from blue-green and considered combining the strategies. Next: Lesson 157 — Feature Flags.

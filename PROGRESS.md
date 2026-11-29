@@ -19,9 +19,10 @@ Module 11 completed.
 
 - [x] L154 — CI/CD
 - [x] L155 — Blue-Green Deployment
+- [x] L156 — Canary Deployment
 
 ### Current Lesson
-L155 — Blue-Green Deployment
+L156 — Canary Deployment
 
 ### Next Lesson
-L156 — Canary Deployment
+L157 — Feature Flags

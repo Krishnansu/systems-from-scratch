@@ -239,7 +239,7 @@
 ## Module 12 — Production Systems
 
 - [x] CI/CD
-- [ ] Blue-Green Deployment
+- [x] Blue-Green Deployment
 - [ ] Canary Deployment
 - [ ] Feature Flags
 - [ ] CDN
