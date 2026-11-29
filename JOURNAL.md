@@ -535,3 +535,8 @@ Studied progressive production exposure: routing a small share of traffic to a n
 ## 2026-11-29 — Lesson 157: Feature Flags
 
 Studied how feature flags decouple deployment from feature release. Covered release, operational, experiment, and permission flags; local, remote, and hybrid evaluation; deterministic user-based percentage rollouts; targeting rules; and the distinction between canary routing and feature exposure. Examined configuration propagation, safe defaults, observability, flag lifecycle, technical debt, and why feature flags cannot replace backend authorization. Next: Lesson 158 — CDN.
+
+
+## 2026-11-29 — Lesson 158: CDN
+
+Studied Content Delivery Networks as geographically distributed edge infrastructure for serving cacheable content close to users. Covered PoPs, edge caches, origin shields, cache hits and misses, edge routing, browser versus shared caching, HTTP cache directives, cache keys and Vary, ETag-based revalidation, TTL, purge/invalidation, versioned assets, safe caching of API responses, and CDN security capabilities. Examined production debugging of stale content and cross-user cache leakage. Next: Lesson 159 — Production DNS and Global Traffic Management.

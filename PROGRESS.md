@@ -21,9 +21,10 @@ Module 11 completed.
 - [x] L155 — Blue-Green Deployment
 - [x] L156 — Canary Deployment
 - [x] L157 — Feature Flags
+- [x] L158 — CDN
 
 ### Current Lesson
-L157 — Feature Flags
+L158 — CDN
 
 ### Next Lesson
-L158 — CDN
+L159 — Production DNS and Global Traffic Management
