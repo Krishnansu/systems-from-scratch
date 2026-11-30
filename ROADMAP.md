@@ -247,5 +247,5 @@
 - [x] Infrastructure as Code
 - [x] Cloud Architecture
 - [x] Disaster Recovery
-- [ ] Security Fundamentals
-- [ ] Cost Optimization
+- [x] Security Fundamentals
+- [x] Cost Optimization
