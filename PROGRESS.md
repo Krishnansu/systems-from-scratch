@@ -24,9 +24,10 @@ Module 11 completed.
 - [x] L158 — CDN
 - [x] L159 — Production DNS and Global Traffic Management
 - [x] L160 — Infrastructure as Code
+- [x] L161 — Cloud Architecture
 
 ### Current Lesson
-L160 — Infrastructure as Code
+L161 — Cloud Architecture
 
 ### Next Lesson
-L161 — Cloud Architecture
+L162 — Disaster Recovery

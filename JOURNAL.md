@@ -550,3 +550,8 @@ Studied production DNS and how CNAME-based hostnames connect to GTM-controlled D
 ## 2026-11-29 — Lesson 160: Infrastructure as Code
 
 Studied Infrastructure as Code and why production infrastructure should be reproducible, version-controlled, reviewable, and automated. Compared declarative and imperative approaches, then explored Terraform providers, resources, data sources, variables, outputs, and modules. Traced the Terraform init → plan → review → apply lifecycle and examined how state maps configuration to real resources, why remote state and locking matter, and how drift is detected. Covered idempotency, dependency graphs, production CI/CD practices, state security, and the complementary roles of Terraform, configuration management, and Kubernetes. Next: Lesson 161 — Cloud Architecture.
+
+
+## 2026-11-29 — Lesson 161: Cloud Architecture
+
+Studied cloud architecture building blocks and how they combine into production systems. Covered regions, availability zones and failure domains; VPCs, subnets, route tables, gateways and security boundaries; VMs, Kubernetes and serverless compute; object, block and file storage; managed services and shared responsibility. Designed multi-AZ architectures using load balancing, health checks, autoscaling and database HA. Distinguished stateless application instances from stateful dependencies and compared multi-AZ with multi-region resilience. Next: Lesson 162 — Disaster Recovery.
