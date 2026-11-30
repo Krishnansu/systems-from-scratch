@@ -245,7 +245,7 @@
 - [x] CDN
 - [x] Production DNS and Global Traffic Management (CNAMEs, Endpoint management, GSLB, Regional Failover)
 - [x] Infrastructure as Code
-- [ ] Cloud Architecture
-- [ ] Disaster Recovery
+- [x] Cloud Architecture
+- [x] Disaster Recovery
 - [ ] Security Fundamentals
 - [ ] Cost Optimization

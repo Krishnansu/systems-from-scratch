@@ -25,9 +25,10 @@ Module 11 completed.
 - [x] L159 — Production DNS and Global Traffic Management
 - [x] L160 — Infrastructure as Code
 - [x] L161 — Cloud Architecture
+- [x] L162 — Disaster Recovery
 
 ### Current Lesson
-L161 — Cloud Architecture
+L162 — Disaster Recovery
 
 ### Next Lesson
-L162 — Disaster Recovery
+L163 — Security Fundamentals

@@ -555,3 +555,8 @@ Studied Infrastructure as Code and why production infrastructure should be repro
 ## 2026-11-29 — Lesson 161: Cloud Architecture
 
 Studied cloud architecture building blocks and how they combine into production systems. Covered regions, availability zones and failure domains; VPCs, subnets, route tables, gateways and security boundaries; VMs, Kubernetes and serverless compute; object, block and file storage; managed services and shared responsibility. Designed multi-AZ architectures using load balancing, health checks, autoscaling and database HA. Distinguished stateless application instances from stateful dependencies and compared multi-AZ with multi-region resilience. Next: Lesson 162 — Disaster Recovery.
+
+
+## 2026-11-30 — Lesson 162: Disaster Recovery
+
+Studied disaster recovery objectives (RTO/RPO), backups versus replication and snapshots, and recovery strategies from backup-and-restore through multi-site active-active. Covered safe failover and failback, split-brain prevention, end-to-end dependency recovery, and the importance of restore and regional recovery exercises. Next: Lesson 163 — Security Fundamentals.
