@@ -26,9 +26,10 @@ Module 11 completed.
 - [x] L160 — Infrastructure as Code
 - [x] L161 — Cloud Architecture
 - [x] L162 — Disaster Recovery
+- [x] L163 — Security Fundamentals
 
 ### Current Lesson
-L162 — Disaster Recovery
+L163 — Security Fundamentals
 
 ### Next Lesson
-L163 — Security Fundamentals
+L164 — Cost Optimization

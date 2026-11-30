@@ -560,3 +560,8 @@ Studied cloud architecture building blocks and how they combine into production 
 ## 2026-11-30 — Lesson 162: Disaster Recovery
 
 Studied disaster recovery objectives (RTO/RPO), backups versus replication and snapshots, and recovery strategies from backup-and-restore through multi-site active-active. Covered safe failover and failback, split-brain prevention, end-to-end dependency recovery, and the importance of restore and regional recovery exercises. Next: Lesson 163 — Security Fundamentals.
+
+
+## 2026-11-30 — Lesson 163: Security Fundamentals
+
+Studied production security as an end-to-end system property. Covered the CIA triad, threat modeling and STRIDE, least privilege, defense in depth, secure defaults, attack-surface reduction, data protection and secrets management, application/API vulnerabilities, software supply-chain and infrastructure security, vulnerability management, and incident response. Connected the principles to an e-commerce API running on Kubernetes. Next: Lesson 164 — Cost Optimization.
