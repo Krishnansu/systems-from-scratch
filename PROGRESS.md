@@ -27,9 +27,12 @@ Module 11 completed.
 - [x] L161 — Cloud Architecture
 - [x] L162 — Disaster Recovery
 - [x] L163 — Security Fundamentals
+- [x] L164 — Cost Optimization
+
+Module 12 completed.
 
 ### Current Lesson
-L163 — Security Fundamentals
+L164 — Cost Optimization
 
 ### Next Lesson
-L164 — Cost Optimization
+To be decided during the next roadmap review.

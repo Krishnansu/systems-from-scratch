@@ -565,3 +565,8 @@ Studied disaster recovery objectives (RTO/RPO), backups versus replication and s
 ## 2026-11-30 — Lesson 163: Security Fundamentals
 
 Studied production security as an end-to-end system property. Covered the CIA triad, threat modeling and STRIDE, least privilege, defense in depth, secure defaults, attack-surface reduction, data protection and secrets management, application/API vulnerabilities, software supply-chain and infrastructure security, vulnerability management, and incident response. Connected the principles to an e-commerce API running on Kubernetes. Next: Lesson 164 — Cost Optimization.
+
+
+## 2026-11-30 — Lesson 164: Cost Optimization
+
+Completed Module 12 — Production Systems by studying cloud cost drivers, rightsizing, autoscaling and pricing models, storage lifecycle and network egress optimization, unit economics, and FinOps. Emphasized investigating cost anomalies before changing capacity and validating that optimizations preserve performance, reliability, and recovery requirements. Next: roadmap review.
